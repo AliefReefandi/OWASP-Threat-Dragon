@@ -1,0 +1,18 @@
+{
+  "version": "2.6.2",
+  "release_version": "",
+  "released_at": "",
+  "summary": {
+    "title": "Threat Model - CatatUang",
+    "owner": "Tim Pengembang CatatUang",
+    "description": "Threat modeling aplikasi pencatatan pemasukan dan pengeluaran berdasarkan DFD Level 2 proses Ubah Transaksi.",
+    "id": 0
+  },
+  "detail": {
+    "contributors": [],
+    "diagrams": [],
+    "diagramTop": 0,
+    "reviewer": "",
+    "threatTop": 0
+  }
+}
