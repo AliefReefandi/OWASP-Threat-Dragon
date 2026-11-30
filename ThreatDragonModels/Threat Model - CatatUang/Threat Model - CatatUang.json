@@ -28,8 +28,8 @@
         "cells": [
           {
             "position": {
-              "x": 30,
-              "y": 180
+              "x": 10,
+              "y": 280
             },
             "size": {
               "width": 112.5,
@@ -146,7 +146,7 @@
           {
             "position": {
               "x": 350,
-              "y": 180
+              "y": 280
             },
             "size": {
               "width": 60,
@@ -265,128 +265,8 @@
           },
           {
             "position": {
-              "x": 690,
-              "y": 180
-            },
-            "size": {
-              "width": 60,
-              "height": 60
-            },
-            "attrs": {
-              "text": {
-                "text": "1.2.2 Memvalidasi Perubahan"
-              },
-              "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
-              }
-            },
-            "visible": true,
-            "shape": "process",
-            "ports": {
-              "groups": {
-                "top": {
-                  "position": "top",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "right": {
-                  "position": "right",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "bottom": {
-                  "position": "bottom",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "left": {
-                  "position": "left",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                }
-              },
-              "items": [
-                {
-                  "group": "top",
-                  "id": "d7960cfa-fca2-485b-9b81-3c774a973800"
-                },
-                {
-                  "group": "right",
-                  "id": "bfe9c0b8-c011-4f59-a0a1-fbe61bf3fea9"
-                },
-                {
-                  "group": "bottom",
-                  "id": "44ca0e49-590a-4853-aca9-bf64f8ba0c73"
-                },
-                {
-                  "group": "left",
-                  "id": "117118cb-1931-4f59-a6d4-57198746f1b4"
-                }
-              ]
-            },
-            "id": "b7743fe6-40ba-43a5-a635-e8387a128887",
-            "zIndex": 3,
-            "data": {
-              "type": "tm.Process",
-              "name": "1.2.2 Memvalidasi Perubahan",
-              "description": "Memeriksa validitas data perubahan transaksi sebelum disimpan.",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "handlesCardPayment": false,
-              "handlesGoodsOrServices": false,
-              "isWebApplication": false,
-              "privilegeLevel": "",
-              "threats": []
-            }
-          },
-          {
-            "position": {
-              "x": 970,
-              "y": 210
+              "x": 1000,
+              "y": 280
             },
             "size": {
               "width": 60,
@@ -505,8 +385,548 @@
           },
           {
             "position": {
-              "x": 1140,
-              "y": 160
+              "x": 697,
+              "y": 280
+            },
+            "size": {
+              "width": 60,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "1.2.2 Memvalidasi Perubahan"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "d7960cfa-fca2-485b-9b81-3c774a973800"
+                },
+                {
+                  "group": "right",
+                  "id": "bfe9c0b8-c011-4f59-a0a1-fbe61bf3fea9"
+                },
+                {
+                  "group": "bottom",
+                  "id": "44ca0e49-590a-4853-aca9-bf64f8ba0c73"
+                },
+                {
+                  "group": "left",
+                  "id": "117118cb-1931-4f59-a6d4-57198746f1b4"
+                }
+              ]
+            },
+            "id": "37f1004a-e752-4966-96fd-58d2be3814df",
+            "zIndex": 6,
+            "data": {
+              "type": "tm.Process",
+              "name": "1.2.2 Memvalidasi Perubahan",
+              "description": "Memeriksa validitas data perubahan transaksi sebelum disimpan.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "ID transaksi",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "ID transaksi"
+            ],
+            "id": "9b83e8ef-398f-4b4d-b539-df4a0624affb",
+            "source": {
+              "x": 123,
+              "y": 308
+            },
+            "target": {
+              "cell": "15562964-1b43-4d8e-9a86-0df73f37d394",
+              "port": "117118cb-1931-4f59-a6d4-57198746f1b4"
+            },
+            "vertices": [
+              {
+                "x": 240,
+                "y": 350
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data transaksi tersimpan",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data transaksi tersimpan"
+            ],
+            "id": "98558831-a425-46a2-a7e3-807dd371d96e",
+            "source": {
+              "x": 1250,
+              "y": 308
+            },
+            "target": {
+              "cell": "15562964-1b43-4d8e-9a86-0df73f37d394",
+              "port": "d7960cfa-fca2-485b-9b81-3c774a973800"
+            },
+            "vertices": [
+              {
+                "x": 810,
+                "y": 180
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data transaksi ditemukan",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data transaksi ditemukan"
+            ],
+            "id": "d45e3d21-669c-4761-979f-338022e1130b",
+            "source": {
+              "x": 410,
+              "y": 308
+            },
+            "target": {
+              "cell": "37f1004a-e752-4966-96fd-58d2be3814df",
+              "port": "117118cb-1931-4f59-a6d4-57198746f1b4"
+            },
+            "vertices": [
+              {
+                "x": 540,
+                "y": 350
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data perubahan transaksi",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data perubahan transaksi"
+            ],
+            "id": "7726d28d-482d-4cb1-b0ad-80a8c6f75aba",
+            "source": {
+              "cell": "a80d6119-91a0-40ef-8e38-9a0881d49691",
+              "port": "412e271c-77ef-467a-838d-95da9665143c"
+            },
+            "target": {
+              "cell": "37f1004a-e752-4966-96fd-58d2be3814df",
+              "port": "d7960cfa-fca2-485b-9b81-3c774a973800"
+            },
+            "vertices": [
+              {
+                "x": 380,
+                "y": 200
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data valid dan siap disimpan",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data valid dan siap disimpan"
+            ],
+            "id": "1b77e691-f554-4ae9-b4d3-8e5d92f10579",
+            "source": {
+              "x": 757,
+              "y": 308
+            },
+            "target": {
+              "cell": "383e669f-a6aa-4f86-80b3-c325d3324256",
+              "port": "117118cb-1931-4f59-a6d4-57198746f1b4"
+            },
+            "vertices": [
+              {
+                "x": 880,
+                "y": 340
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Pesan validasi gagal",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Pesan validasi gagal"
+            ],
+            "id": "7c49c213-2a56-429d-bffb-923a8cd1d712",
+            "source": {
+              "x": 724,
+              "y": 340
+            },
+            "target": {
+              "cell": "a80d6119-91a0-40ef-8e38-9a0881d49691",
+              "port": "2daa2562-8c8d-42af-ba46-434184816592"
+            },
+            "vertices": [
+              {
+                "x": 420,
+                "y": 440
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data transaksi diperbarui",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data transaksi diperbarui"
+            ],
+            "id": "77754255-7a08-4680-85b9-8ee6dcdd7dfc",
+            "source": {
+              "cell": "383e669f-a6aa-4f86-80b3-c325d3324256",
+              "port": "bfe9c0b8-c011-4f59-a0a1-fbe61bf3fea9"
+            },
+            "target": {
+              "cell": "fbae0e94-4561-4d2d-a554-57ab85b0a33a",
+              "port": "cf8f6a40-a113-4e89-855e-958d51656255"
+            },
+            "vertices": [
+              {
+                "x": 1190,
+                "y": 360
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Status perubahan",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Status perubahan"
+            ],
+            "id": "19925323-6ec9-45c5-bdec-f111a1862bd4",
+            "source": {
+              "x": 1071,
+              "y": 320
+            },
+            "target": {
+              "cell": "a80d6119-91a0-40ef-8e38-9a0881d49691",
+              "port": "28993536-b3f4-4c65-9e46-d71801d42f23"
+            },
+            "vertices": [
+              {
+                "x": 750,
+                "y": 440
+              },
+              {
+                "x": 670,
+                "y": 420
+              }
+            ]
+          },
+          {
+            "position": {
+              "x": 1249,
+              "y": 280
             },
             "size": {
               "width": 120,
@@ -609,8 +1029,8 @@
                 }
               ]
             },
-            "id": "62a696b6-7b7e-4014-bc54-2a9eca0f7200",
-            "zIndex": 5,
+            "id": "fbae0e94-4561-4d2d-a554-57ab85b0a33a",
+            "zIndex": 11,
             "data": {
               "type": "tm.Store",
               "name": "D1 Data Transaksi",
@@ -626,382 +1046,6 @@
               "storesInventory": false,
               "threats": []
             }
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "ID transaksi",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "ID transaksi"
-            ],
-            "id": "3de6925f-dd55-4949-b14e-c09834f54871",
-            "source": {
-              "x": 143,
-              "y": 211
-            },
-            "target": {
-              "cell": "15562964-1b43-4d8e-9a86-0df73f37d394",
-              "port": "44ca0e49-590a-4853-aca9-bf64f8ba0c73"
-            },
-            "vertices": [
-              {
-                "x": 270,
-                "y": 240
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Data transaksi tersimpan",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Data transaksi tersimpan"
-            ],
-            "id": "6518e234-7b4b-4bb4-b450-91405cd0882f",
-            "source": {
-              "cell": "62a696b6-7b7e-4014-bc54-2a9eca0f7200",
-              "port": "baaeef36-e5cd-4106-911f-79d8fa38da28"
-            },
-            "target": {
-              "cell": "15562964-1b43-4d8e-9a86-0df73f37d394",
-              "port": "d7960cfa-fca2-485b-9b81-3c774a973800"
-            },
-            "vertices": [
-              {
-                "x": 720,
-                "y": 130
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Data transaksi ditemukan",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Data transaksi ditemukan"
-            ],
-            "id": "b00a0b58-c226-4ad8-8631-a200d43551d7",
-            "source": {
-              "x": 410,
-              "y": 220
-            },
-            "target": {
-              "cell": "b7743fe6-40ba-43a5-a635-e8387a128887",
-              "port": "117118cb-1931-4f59-a6d4-57198746f1b4"
-            },
-            "vertices": [
-              {
-                "x": 550,
-                "y": 280
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Data perubahan transaksi",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Data perubahan transaksi"
-            ],
-            "id": "260434e2-6c13-4501-806c-dc54e8fee872",
-            "source": {
-              "cell": "a80d6119-91a0-40ef-8e38-9a0881d49691",
-              "port": "412e271c-77ef-467a-838d-95da9665143c"
-            },
-            "target": {
-              "cell": "b7743fe6-40ba-43a5-a635-e8387a128887",
-              "port": "d7960cfa-fca2-485b-9b81-3c774a973800"
-            },
-            "vertices": [
-              {
-                "x": 250,
-                "y": 130
-              },
-              {
-                "x": 360,
-                "y": 80
-              },
-              {
-                "x": 430,
-                "y": 80
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Status perubahan",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Status perubahan"
-            ],
-            "id": "e6c7721a-5c43-4196-9cb3-49116d4cffd1",
-            "source": {
-              "cell": "383e669f-a6aa-4f86-80b3-c325d3324256",
-              "port": "44ca0e49-590a-4853-aca9-bf64f8ba0c73"
-            },
-            "target": {
-              "cell": "a80d6119-91a0-40ef-8e38-9a0881d49691",
-              "port": "28993536-b3f4-4c65-9e46-d71801d42f23"
-            },
-            "vertices": [
-              {
-                "x": 680,
-                "y": 360
-              },
-              {
-                "x": 540,
-                "y": 360
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Pesan validasi gagal",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Pesan validasi gagal"
-            ],
-            "id": "0e5e13cf-4403-4614-831b-cb8e19e0e495",
-            "source": {
-              "cell": "b7743fe6-40ba-43a5-a635-e8387a128887",
-              "port": "44ca0e49-590a-4853-aca9-bf64f8ba0c73"
-            },
-            "target": {
-              "cell": "a80d6119-91a0-40ef-8e38-9a0881d49691",
-              "port": "2daa2562-8c8d-42af-ba46-434184816592"
-            },
-            "vertices": [
-              {
-                "x": 410,
-                "y": 380
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Data valid dan siap disimpan",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Data valid dan siap disimpan"
-            ],
-            "id": "c779a462-3b1f-4177-8571-cbe5fe0992da",
-            "source": {
-              "cell": "b7743fe6-40ba-43a5-a635-e8387a128887",
-              "port": "bfe9c0b8-c011-4f59-a0a1-fbe61bf3fea9"
-            },
-            "target": {
-              "cell": "383e669f-a6aa-4f86-80b3-c325d3324256",
-              "port": "d7960cfa-fca2-485b-9b81-3c774a973800"
-            },
-            "vertices": [
-              {
-                "x": 820,
-                "y": 280
-              }
-            ]
           }
         ],
         "description": "Threat modeling proses ubah transaksi berdasarkan DFD Level 2 aplikasi CatatUang."
