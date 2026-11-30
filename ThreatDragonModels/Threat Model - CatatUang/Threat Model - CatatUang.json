@@ -385,8 +385,8 @@
           },
           {
             "position": {
-              "x": 1010,
-              "y": 230
+              "x": 970,
+              "y": 210
             },
             "size": {
               "width": 60,
@@ -994,44 +994,14 @@
             },
             "target": {
               "cell": "383e669f-a6aa-4f86-80b3-c325d3324256",
-              "port": "117118cb-1931-4f59-a6d4-57198746f1b4"
+              "port": "d7960cfa-fca2-485b-9b81-3c774a973800"
             },
             "vertices": [
               {
                 "x": 820,
                 "y": 280
               }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            ]
           }
         ],
         "description": "Threat modeling proses ubah transaksi berdasarkan DFD Level 2 aplikasi CatatUang."
