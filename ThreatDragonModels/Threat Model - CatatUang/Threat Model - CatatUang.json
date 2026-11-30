@@ -112,8 +112,8 @@
                 "text": "User"
               },
               "body": {
-                "stroke": "red",
-                "strokeWidth": 2.5,
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
                 "strokeDasharray": null
               }
             },
@@ -210,13 +210,13 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": true,
+              "hasOpenThreats": false,
               "providesAuthentication": false,
               "threats": [
                 {
                   "id": "2f80d33e-9cce-4899-92cf-9213bd9faacb",
                   "title": "Pemalsuan Identitas Pengguna",
-                  "status": "Open",
+                  "status": "Mitigated",
                   "severity": "Medium",
                   "type": "Spoofing",
                   "description": "Penyerang berpotensi menyamar sebagai pengguna yang sah dengan menyalahgunakan kredensial atau sesi autentikasi untuk memperoleh akses ke proses perubahan transaksi.",
@@ -228,7 +228,7 @@
                 }
               ],
               "threatFrequency": {
-                "spoofing": 2,
+                "spoofing": 3,
                 "repudiation": 0
               }
             }
@@ -357,8 +357,8 @@
                   "status": "Open",
                   "severity": "Medium",
                   "type": "Denial of service",
-                  "description": "Penyerang dapat mengirimkan permintaan pencarian transaksi secara berulang atau berlebihan sehingga membebani sumber daya aplikasi dan database, yang berpotensi mengganggu ketersediaan layanan bagi pengguna lain.",
-                  "mitigation": "Menerapkan rate limiting pada endpoint aplikasi, membatasi jumlah permintaan dalam periode tertentu, melakukan validasi request, serta memantau log keamanan untuk mendeteksi pola permintaan yang tidak wajar.",
+                  "description": "Penyerang dapat mengirimkan permintaan pencarian transaksi secara berulang atau berlebihan sehingga membebani sumber daya aplikasi dan database. Kondisi ini berpotensi memperlambat respons sistem atau mengganggu ketersediaan layanan bagi pengguna lain.",
+                  "mitigation": "Menerapkan rate limiting pada endpoint pencarian transaksi dan operasi aplikasi lainnya menggunakan Flask-Limiter. Melakukan validasi request, membatasi ukuran data yang diterima, serta mencatat aktivitas mencurigakan melalui security logging untuk mendeteksi pola permintaan yang tidak wajar.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 5,
@@ -370,7 +370,7 @@
                 "tampering": 0,
                 "repudiation": 0,
                 "informationDisclosure": 0,
-                "denialOfService": 1,
+                "denialOfService": 2,
                 "elevationOfPrivilege": 0
               }
             }
@@ -389,8 +389,8 @@
                 "text": "1.2.3 Menyimpan Perubahan"
               },
               "body": {
-                "stroke": "red",
-                "strokeWidth": 2.5,
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
                 "strokeDasharray": null
               }
             },
@@ -487,7 +487,7 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": true,
+              "hasOpenThreats": false,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
@@ -496,11 +496,11 @@
                 {
                   "id": "2b019f3f-ba98-4a32-8a98-300f11507702",
                   "title": "Penyangkalan Aktivitas Perubahan Transaksi",
-                  "status": "Open",
+                  "status": "Mitigated",
                   "severity": "Medium",
                   "type": "Repudiation",
                   "description": "Pengguna dapat menyangkal pernah melakukan perubahan transaksi apabila sistem tidak memiliki catatan aktivitas yang memadai untuk membuktikan siapa yang melakukan perubahan, kapan perubahan dilakukan, dan data apa yang diubah.",
-                  "mitigation": "Menerapkan security logging untuk mencatat aktivitas perubahan transaksi, termasuk identitas pengguna, waktu aktivitas, dan hasil proses perubahan. Log harus dilindungi dari modifikasi oleh pengguna yang tidak berwenang.",
+                  "mitigation": "Menerapkan security logging untuk mencatat identitas pengguna, waktu aktivitas, dan hasil proses perubahan transaksi. Log dilindungi melalui pembatasan akses serta mekanisme perlindungan integritas agar tidak dapat dimodifikasi oleh pihak yang tidak berwenang.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 3,
@@ -509,7 +509,7 @@
                 {
                   "id": "4d863bb3-8c77-42e8-8370-8edb06cd413d",
                   "title": "Penyalahgunaan Hak Akses Pengguna",
-                  "status": "Open",
+                  "status": "Mitigated",
                   "severity": "High",
                   "type": "Elevation of privilege",
                   "description": "Pengguna yang telah berhasil masuk berpotensi menyalahgunakan kelemahan kontrol akses untuk melakukan perubahan transaksi milik pengguna lain atau memperoleh hak akses yang tidak seharusnya dimiliki.",
@@ -523,18 +523,11 @@
               "threatFrequency": {
                 "spoofing": 0,
                 "tampering": 0,
-                "repudiation": 1,
+                "repudiation": 2,
                 "informationDisclosure": 0,
                 "denialOfService": 0,
-                "elevationOfPrivilege": 1
+                "elevationOfPrivilege": 2
               }
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -551,8 +544,8 @@
                 "text": "1.2.2 Memvalidasi Perubahan"
               },
               "body": {
-                "stroke": "red",
-                "strokeWidth": 2.5,
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
                 "strokeDasharray": null
               }
             },
@@ -649,7 +642,7 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": true,
+              "hasOpenThreats": false,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
@@ -658,7 +651,7 @@
                 {
                   "id": "47d0a0d8-eb3b-477e-b170-57df58930db5",
                   "title": "Manipulasi Data Transaksi",
-                  "status": "Open",
+                  "status": "Mitigated",
                   "severity": "High",
                   "type": "Tampering",
                   "description": "Penyerang dapat memanipulasi data transaksi melalui request yang dikirim ke aplikasi, seperti mengubah nominal, kategori, tanggal, atau ID transaksi untuk memengaruhi data yang diproses dan disimpan.",
@@ -671,7 +664,7 @@
               ],
               "threatFrequency": {
                 "spoofing": 0,
-                "tampering": 1,
+                "tampering": 2,
                 "repudiation": 0,
                 "informationDisclosure": 0,
                 "denialOfService": 0,
@@ -1123,13 +1116,11 @@
                 "text": "D1 Data Transaksi"
               },
               "topLine": {
-                "stroke": "red",
-                "strokeWidth": 2.5,
+                "strokeWidth": 1.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "stroke": "red",
-                "strokeWidth": 2.5,
+                "strokeWidth": 1.5,
                 "strokeDasharray": null
               }
             },
@@ -1226,7 +1217,7 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": true,
+              "hasOpenThreats": false,
               "isALog": false,
               "isEncrypted": false,
               "isSigned": false,
@@ -1236,11 +1227,11 @@
                 {
                   "id": "370b390c-4a12-4cfa-809d-7a2b5e669ab0",
                   "title": "Akses Tidak Sah terhadap Data Transaksi",
-                  "status": "Open",
+                  "status": "Mitigated",
                   "severity": "High",
                   "type": "Information disclosure",
                   "description": "Penyerang atau pengguna yang tidak berwenang berpotensi mengakses data transaksi milik pengguna lain melalui manipulasi ID transaksi atau kelemahan pemeriksaan hak akses. Hal ini dapat menyebabkan kebocoran informasi keuangan pribadi.",
-                  "mitigation": "Menerapkan pemeriksaan kepemilikan transaksi berdasarkan user ID pada setiap operasi pengambilan dan perubahan data, menggunakan parameterized SQL, serta membatasi akses database hanya untuk komponen aplikasi yang berwenang.",
+                  "mitigation": "Menerapkan pemeriksaan kepemilikan transaksi berdasarkan user_id pada setiap operasi pengambilan, perubahan, dan penghapusan data. Menggunakan parameterized SQL untuk mencegah SQL Injection serta menerapkan autentikasi pada setiap endpoint yang memerlukan akses terhadap data transaksi.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 4,
@@ -1250,7 +1241,7 @@
               "threatFrequency": {
                 "tampering": 0,
                 "repudiation": 0,
-                "informationDisclosure": 1,
+                "informationDisclosure": 3,
                 "denialOfService": 0
               }
             }
